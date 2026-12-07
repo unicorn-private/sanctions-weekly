@@ -1,0 +1,131 @@
+{
+ "period": {
+  "from": "2026-12-01",
+  "to": "2026-12-07"
+ },
+ "generatedAt": "2026-12-07T20:31:57.910Z",
+ "totalNewEntries": 41,
+ "days": [
+  {
+   "date": "2026-12-01",
+   "newEntries": 1
+  },
+  {
+   "date": "2026-12-02",
+   "newEntries": 4
+  },
+  {
+   "date": "2026-12-03",
+   "newEntries": 19
+  },
+  {
+   "date": "2026-12-04",
+   "newEntries": 2
+  },
+  {
+   "date": "2026-12-05",
+   "newEntries": 6
+  },
+  {
+   "date": "2026-12-06",
+   "newEntries": 6
+  },
+  {
+   "date": "2026-12-07",
+   "newEntries": 3
+  }
+ ],
+ "byCountry": {
+  "RU": {
+   "UK": 16
+  },
+  "IL": {
+   "PEP_WD": 5
+  },
+  "AE": {
+   "US_CSL": 1,
+   "OFAC_SDN": 1
+  },
+  "BD": {
+   "WB_DEBAR": 2
+  },
+  "CW": {
+   "PEP_WD": 2
+  },
+  "PL": {
+   "PEP_WD": 1
+  },
+  "CO": {
+   "PEP_WD": 1
+  },
+  "PK": {
+   "OFAC_SDN": 1
+  },
+  "TG": {
+   "UK": 1
+  },
+  "CA": {
+   "PEP_WD": 1
+  },
+  "TH": {
+   "PEP_WD": 1
+  },
+  "LV": {
+   "PEP_WD": 1
+  },
+  "AL": {
+   "PEP_WD": 1
+  },
+  "AZ": {
+   "PEP_WD": 1
+  },
+  "NG": {
+   "PEP_WD": 1
+  },
+  "RW": {
+   "PEP_WD": 1
+  },
+  "SE": {
+   "PEP_WD": 1
+  },
+  "IS": {
+   "PEP_WD": 1
+  },
+  "KG": {
+   "PEP_WD": 1
+  }
+ },
+ "byList": {
+  "PEP_WD": 19,
+  "US_CSL": 1,
+  "WB_DEBAR": 2,
+  "OFAC_SDN": 2,
+  "UK": 17
+ },
+ "lists": {
+  "PEP_WD": {
+   "name": "Possible politically exposed persons (Wikidata)",
+   "url": "https://www.wikidata.org/"
+  },
+  "US_CSL": {
+   "name": "U.S. Consolidated Screening List (BIS Entity List, Denied Persons, Unverified, Military End User; State ITAR Debarred, Nonproliferation)",
+   "url": "https://www.trade.gov/consolidated-screening-list"
+  },
+  "WB_DEBAR": {
+   "name": "World Bank Debarred Firms and Individuals (with cross debarments)",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement/debarred-firms"
+  },
+  "OFAC_SDN": {
+   "name": "OFAC Specially Designated Nationals (SDN) List",
+   "url": "https://ofac.treasury.gov/specially-designated-nationals-and-blocked-persons-list-sdn-human-readable-lists"
+  },
+  "UK": {
+   "name": "UK Sanctions List",
+   "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+  }
+ },
+ "source": "Daily comparison of the official sanctions lists monitored by Unicorn Intelligence. Aggregated counts only, no names.",
+ "license": "CC BY 4.0, attribution: Unicorn Intelligence (https://intel.unicornprivate.com)",
+ "page": "https://intel.unicornprivate.com/sanctions/today/",
+ "docs": "https://intel.unicornprivate.com/docs#public-sanctions-weekly"
+}

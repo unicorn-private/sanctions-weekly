@@ -1,0 +1,336 @@
+{
+ "week": "2026-50",
+ "previousWeek": "2026-49",
+ "period": {
+  "from": "2026-12-01",
+  "to": "2026-12-07"
+ },
+ "totalNewEntries": 41,
+ "previousTotalNewEntries": 200,
+ "change": -159,
+ "rows": [
+  {
+   "country": "BJ",
+   "list": "PEP_WD",
+   "thisWeek": 0,
+   "previousWeek": 64,
+   "change": -64
+  },
+  {
+   "country": "BR",
+   "list": "PEP_WD",
+   "thisWeek": 0,
+   "previousWeek": 47,
+   "change": -47
+  },
+  {
+   "country": "RU",
+   "list": "UK",
+   "thisWeek": 16,
+   "previousWeek": 0,
+   "change": 16
+  },
+  {
+   "country": "AE",
+   "list": "OFAC_SDN",
+   "thisWeek": 1,
+   "previousWeek": 16,
+   "change": -15
+  },
+  {
+   "country": "IR",
+   "list": "OFAC_SDN",
+   "thisWeek": 0,
+   "previousWeek": 12,
+   "change": -12
+  },
+  {
+   "country": "MH",
+   "list": "PEP_WD",
+   "thisWeek": 0,
+   "previousWeek": 9,
+   "change": -9
+  },
+  {
+   "country": "LT",
+   "list": "PEP_WD",
+   "thisWeek": 0,
+   "previousWeek": 8,
+   "change": -8
+  },
+  {
+   "country": "BB",
+   "list": "WB_DEBAR",
+   "thisWeek": 0,
+   "previousWeek": 6,
+   "change": -6
+  },
+  {
+   "country": "CA",
+   "list": "WB_DEBAR",
+   "thisWeek": 0,
+   "previousWeek": 4,
+   "change": -4
+  },
+  {
+   "country": "MM",
+   "list": "UK",
+   "thisWeek": 0,
+   "previousWeek": 4,
+   "change": -4
+  },
+  {
+   "country": "MY",
+   "list": "US_CSL",
+   "thisWeek": 0,
+   "previousWeek": 3,
+   "change": -3
+  },
+  {
+   "country": "SG",
+   "list": "US_CSL",
+   "thisWeek": 0,
+   "previousWeek": 3,
+   "change": -3
+  },
+  {
+   "country": "AU",
+   "list": "WB_DEBAR",
+   "thisWeek": 0,
+   "previousWeek": 2,
+   "change": -2
+  },
+  {
+   "country": "BD",
+   "list": "WB_DEBAR",
+   "thisWeek": 2,
+   "previousWeek": 0,
+   "change": 2
+  },
+  {
+   "country": "CF",
+   "list": "WB_DEBAR",
+   "thisWeek": 0,
+   "previousWeek": 2,
+   "change": -2
+  },
+  {
+   "country": "CW",
+   "list": "PEP_WD",
+   "thisWeek": 2,
+   "previousWeek": 0,
+   "change": 2
+  },
+  {
+   "country": "IL",
+   "list": "PEP_WD",
+   "thisWeek": 5,
+   "previousWeek": 3,
+   "change": 2
+  },
+  {
+   "country": "RU",
+   "list": "PEP_WD",
+   "thisWeek": 0,
+   "previousWeek": 2,
+   "change": -2
+  },
+  {
+   "country": "US",
+   "list": "PEP_WD",
+   "thisWeek": 0,
+   "previousWeek": 2,
+   "change": -2
+  },
+  {
+   "country": "AE",
+   "list": "US_CSL",
+   "thisWeek": 1,
+   "previousWeek": 0,
+   "change": 1
+  },
+  {
+   "country": "AL",
+   "list": "PEP_WD",
+   "thisWeek": 1,
+   "previousWeek": 0,
+   "change": 1
+  },
+  {
+   "country": "AZ",
+   "list": "PEP_WD",
+   "thisWeek": 1,
+   "previousWeek": 0,
+   "change": 1
+  },
+  {
+   "country": "CA",
+   "list": "PEP_WD",
+   "thisWeek": 1,
+   "previousWeek": 0,
+   "change": 1
+  },
+  {
+   "country": "CL",
+   "list": "WB_DEBAR",
+   "thisWeek": 0,
+   "previousWeek": 1,
+   "change": -1
+  },
+  {
+   "country": "CN",
+   "list": "OFAC_SDN",
+   "thisWeek": 0,
+   "previousWeek": 1,
+   "change": -1
+  },
+  {
+   "country": "CO",
+   "list": "PEP_WD",
+   "thisWeek": 1,
+   "previousWeek": 0,
+   "change": 1
+  },
+  {
+   "country": "GU",
+   "list": "PEP_WD",
+   "thisWeek": 0,
+   "previousWeek": 1,
+   "change": -1
+  },
+  {
+   "country": "HU",
+   "list": "PEP_WD",
+   "thisWeek": 0,
+   "previousWeek": 1,
+   "change": -1
+  },
+  {
+   "country": "IS",
+   "list": "PEP_WD",
+   "thisWeek": 1,
+   "previousWeek": 0,
+   "change": 1
+  },
+  {
+   "country": "KG",
+   "list": "PEP_WD",
+   "thisWeek": 1,
+   "previousWeek": 0,
+   "change": 1
+  },
+  {
+   "country": "LV",
+   "list": "PEP_WD",
+   "thisWeek": 1,
+   "previousWeek": 0,
+   "change": 1
+  },
+  {
+   "country": "NG",
+   "list": "PEP_WD",
+   "thisWeek": 1,
+   "previousWeek": 0,
+   "change": 1
+  },
+  {
+   "country": "PK",
+   "list": "OFAC_SDN",
+   "thisWeek": 1,
+   "previousWeek": 0,
+   "change": 1
+  },
+  {
+   "country": "PL",
+   "list": "PEP_WD",
+   "thisWeek": 1,
+   "previousWeek": 0,
+   "change": 1
+  },
+  {
+   "country": "PR",
+   "list": "PEP_WD",
+   "thisWeek": 0,
+   "previousWeek": 1,
+   "change": -1
+  },
+  {
+   "country": "RU",
+   "list": "EU",
+   "thisWeek": 0,
+   "previousWeek": 1,
+   "change": -1
+  },
+  {
+   "country": "RW",
+   "list": "PEP_WD",
+   "thisWeek": 1,
+   "previousWeek": 0,
+   "change": 1
+  },
+  {
+   "country": "SE",
+   "list": "PEP_WD",
+   "thisWeek": 1,
+   "previousWeek": 0,
+   "change": 1
+  },
+  {
+   "country": "TG",
+   "list": "UK",
+   "thisWeek": 1,
+   "previousWeek": 0,
+   "change": 1
+  },
+  {
+   "country": "TH",
+   "list": "US_CSL",
+   "thisWeek": 0,
+   "previousWeek": 1,
+   "change": -1
+  },
+  {
+   "country": "TR",
+   "list": "OFAC_SDN",
+   "thisWeek": 0,
+   "previousWeek": 1,
+   "change": -1
+  },
+  {
+   "country": "US",
+   "list": "WB_DEBAR",
+   "thisWeek": 0,
+   "previousWeek": 1,
+   "change": -1
+  },
+  {
+   "country": "VE",
+   "list": "PEP_WD",
+   "thisWeek": 0,
+   "previousWeek": 1,
+   "change": -1
+  },
+  {
+   "country": "WS",
+   "list": "PEP_WD",
+   "thisWeek": 0,
+   "previousWeek": 1,
+   "change": -1
+  },
+  {
+   "country": "YE",
+   "list": "UK",
+   "thisWeek": 0,
+   "previousWeek": 1,
+   "change": -1
+  },
+  {
+   "country": "TH",
+   "list": "PEP_WD",
+   "thisWeek": 1,
+   "previousWeek": 1,
+   "change": 0
+  }
+ ],
+ "license": "CC BY 4.0, attribution: Unicorn Intelligence (https://intel.unicornprivate.com)"
+}
