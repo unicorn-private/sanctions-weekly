@@ -1,0 +1,171 @@
+{
+ "period": {
+  "from": "2026-12-15",
+  "to": "2026-12-21"
+ },
+ "generatedAt": "2026-12-21T16:39:55.471Z",
+ "totalNewEntries": 1689,
+ "days": [
+  {
+   "date": "2026-12-15",
+   "newEntries": 3
+  },
+  {
+   "date": "2026-12-16",
+   "newEntries": 16
+  },
+  {
+   "date": "2026-12-17",
+   "newEntries": 1580
+  },
+  {
+   "date": "2026-12-18",
+   "newEntries": 0
+  },
+  {
+   "date": "2026-12-19",
+   "newEntries": 2
+  },
+  {
+   "date": "2026-12-20",
+   "newEntries": 87
+  },
+  {
+   "date": "2026-12-21",
+   "newEntries": 1
+  }
+ ],
+ "byCountry": {
+  "RU": {
+   "UK": 1,
+   "EU": 1555,
+   "PEP_WD": 2
+  },
+  "BS": {
+   "OFAC_SDN": 22
+  },
+  "SG": {
+   "US_CSL": 13
+  },
+  "CU": {
+   "OFAC_SDN": 13
+  },
+  "TW": {
+   "US_CSL": 12
+  },
+  "MY": {
+   "US_CSL": 9
+  },
+  "KH": {
+   "OFAC_SDN": 7
+  },
+  "CN": {
+   "US_CSL": 4,
+   "OFAC_SDN": 1
+  },
+  "IN": {
+   "OFAC_SDN": 5
+  },
+  "TR": {
+   "OFAC_SDN": 5
+  },
+  "SS": {
+   "UK": 4
+  },
+  "AE": {
+   "US_CSL": 4
+  },
+  "IR": {
+   "PEP_WD": 1,
+   "OFAC_SDN": 2
+  },
+  "IL": {
+   "PEP_WD": 3
+  },
+  "GB": {
+   "OFAC_SDN": 3
+  },
+  "JP": {
+   "US_CSL": 3
+  },
+  "HK": {
+   "US_CSL": 3
+  },
+  "SE": {
+   "PEP_WD": 2
+  },
+  "ID": {
+   "US_CSL": 2
+  },
+  "PK": {
+   "OFAC_SDN": 1,
+   "US_CSL": 1
+  },
+  "UG": {
+   "PEP_WD": 1
+  },
+  "LA": {
+   "OFAC_SDN": 1
+  },
+  "KG": {
+   "PEP_WD": 1
+  },
+  "JM": {
+   "OFAC_SDN": 1
+  },
+  "BA": {
+   "PEP_WD": 1
+  },
+  "FR": {
+   "US_CSL": 1
+  },
+  "KR": {
+   "US_CSL": 1
+  },
+  "OM": {
+   "OFAC_SDN": 1
+  },
+  "PA": {
+   "OFAC_SDN": 1
+  },
+  "BR": {
+   "US_CSL": 1
+  },
+  "TH": {
+   "US_CSL": 1
+  }
+ },
+ "byList": {
+  "PEP_WD": 11,
+  "UK": 5,
+  "US_CSL": 55,
+  "OFAC_SDN": 63,
+  "EU": 1555
+ },
+ "lists": {
+  "PEP_WD": {
+   "name": "Possible politically exposed persons (Wikidata)",
+   "url": "https://www.wikidata.org/"
+  },
+  "UK": {
+   "name": "UK Sanctions List",
+   "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
+  },
+  "US_CSL": {
+   "name": "U.S. Consolidated Screening List (BIS Entity List, Denied Persons, Unverified, Military End User; State ITAR Debarred, Nonproliferation)",
+   "url": "https://www.trade.gov/consolidated-screening-list"
+  },
+  "OFAC_SDN": {
+   "name": "OFAC Specially Designated Nationals (SDN) List",
+   "url": "https://ofac.treasury.gov/specially-designated-nationals-and-blocked-persons-list-sdn-human-readable-lists"
+  },
+  "EU": {
+   "name": "EU Consolidated Financial Sanctions List",
+   "url": "https://data.europa.eu/data/datasets/consolidated-list-of-persons-groups-and-entities-subject-to-eu-financial-sanctions"
+  }
+ },
+ "source": "Daily comparison of the official sanctions lists monitored by Unicorn Intelligence. Aggregated counts only, no names.",
+ "license": "CC BY 4.0, attribution: Unicorn Intelligence (https://intel.unicornprivate.com)",
+ "page": "https://intel.unicornprivate.com/sanctions/today/",
+ "docs": "https://intel.unicornprivate.com/docs#public-sanctions-weekly"
+}

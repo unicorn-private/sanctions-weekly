@@ -1,0 +1,504 @@
+{
+ "week": "2026-52",
+ "previousWeek": "2026-51",
+ "period": {
+  "from": "2026-12-15",
+  "to": "2026-12-21"
+ },
+ "totalNewEntries": 1689,
+ "previousTotalNewEntries": 349,
+ "change": 1340,
+ "rows": [
+  {
+   "country": "RU",
+   "list": "EU",
+   "thisWeek": 1555,
+   "previousWeek": 0,
+   "change": 1555
+  },
+  {
+   "country": "TD",
+   "list": "PEP_WD",
+   "thisWeek": 0,
+   "previousWeek": 156,
+   "change": -156
+  },
+  {
+   "country": "TG",
+   "list": "PEP_WD",
+   "thisWeek": 0,
+   "previousWeek": 81,
+   "change": -81
+  },
+  {
+   "country": "MX",
+   "list": "OFAC_SDN",
+   "thisWeek": 0,
+   "previousWeek": 33,
+   "change": -33
+  },
+  {
+   "country": "BS",
+   "list": "OFAC_SDN",
+   "thisWeek": 22,
+   "previousWeek": 0,
+   "change": 22
+  },
+  {
+   "country": "CU",
+   "list": "OFAC_SDN",
+   "thisWeek": 13,
+   "previousWeek": 0,
+   "change": 13
+  },
+  {
+   "country": "SG",
+   "list": "US_CSL",
+   "thisWeek": 13,
+   "previousWeek": 0,
+   "change": 13
+  },
+  {
+   "country": "TW",
+   "list": "US_CSL",
+   "thisWeek": 12,
+   "previousWeek": 0,
+   "change": 12
+  },
+  {
+   "country": "MY",
+   "list": "US_CSL",
+   "thisWeek": 9,
+   "previousWeek": 0,
+   "change": 9
+  },
+  {
+   "country": "KH",
+   "list": "OFAC_SDN",
+   "thisWeek": 7,
+   "previousWeek": 0,
+   "change": 7
+  },
+  {
+   "country": "MD",
+   "list": "OFAC_SDN",
+   "thisWeek": 0,
+   "previousWeek": 6,
+   "change": -6
+  },
+  {
+   "country": "AE",
+   "list": "OFAC_SDN",
+   "thisWeek": 0,
+   "previousWeek": 5,
+   "change": -5
+  },
+  {
+   "country": "GB",
+   "list": "OFAC_SDN",
+   "thisWeek": 3,
+   "previousWeek": 8,
+   "change": -5
+  },
+  {
+   "country": "GR",
+   "list": "OFAC_SDN",
+   "thisWeek": 0,
+   "previousWeek": 5,
+   "change": -5
+  },
+  {
+   "country": "IN",
+   "list": "OFAC_SDN",
+   "thisWeek": 5,
+   "previousWeek": 0,
+   "change": 5
+  },
+  {
+   "country": "NL",
+   "list": "PEP_WD",
+   "thisWeek": 0,
+   "previousWeek": 5,
+   "change": -5
+  },
+  {
+   "country": "AE",
+   "list": "US_CSL",
+   "thisWeek": 4,
+   "previousWeek": 0,
+   "change": 4
+  },
+  {
+   "country": "CN",
+   "list": "US_CSL",
+   "thisWeek": 4,
+   "previousWeek": 0,
+   "change": 4
+  },
+  {
+   "country": "SS",
+   "list": "UK",
+   "thisWeek": 4,
+   "previousWeek": 0,
+   "change": 4
+  },
+  {
+   "country": "TR",
+   "list": "OFAC_SDN",
+   "thisWeek": 5,
+   "previousWeek": 1,
+   "change": 4
+  },
+  {
+   "country": "HK",
+   "list": "US_CSL",
+   "thisWeek": 3,
+   "previousWeek": 0,
+   "change": 3
+  },
+  {
+   "country": "IL",
+   "list": "PEP_WD",
+   "thisWeek": 3,
+   "previousWeek": 0,
+   "change": 3
+  },
+  {
+   "country": "JP",
+   "list": "US_CSL",
+   "thisWeek": 3,
+   "previousWeek": 0,
+   "change": 3
+  },
+  {
+   "country": "RU",
+   "list": "OFAC_SDN",
+   "thisWeek": 0,
+   "previousWeek": 3,
+   "change": -3
+  },
+  {
+   "country": "SE",
+   "list": "PEP_WD",
+   "thisWeek": 2,
+   "previousWeek": 5,
+   "change": -3
+  },
+  {
+   "country": "UA",
+   "list": "OFAC_SDN",
+   "thisWeek": 0,
+   "previousWeek": 3,
+   "change": -3
+  },
+  {
+   "country": "ID",
+   "list": "US_CSL",
+   "thisWeek": 2,
+   "previousWeek": 0,
+   "change": 2
+  },
+  {
+   "country": "IN",
+   "list": "PEP_WD",
+   "thisWeek": 0,
+   "previousWeek": 2,
+   "change": -2
+  },
+  {
+   "country": "LU",
+   "list": "PEP_WD",
+   "thisWeek": 0,
+   "previousWeek": 2,
+   "change": -2
+  },
+  {
+   "country": "MH",
+   "list": "OFAC_SDN",
+   "thisWeek": 0,
+   "previousWeek": 2,
+   "change": -2
+  },
+  {
+   "country": "MN",
+   "list": "PEP_WD",
+   "thisWeek": 0,
+   "previousWeek": 2,
+   "change": -2
+  },
+  {
+   "country": "RO",
+   "list": "PEP_WD",
+   "thisWeek": 0,
+   "previousWeek": 2,
+   "change": -2
+  },
+  {
+   "country": "RS",
+   "list": "PEP_WD",
+   "thisWeek": 0,
+   "previousWeek": 2,
+   "change": -2
+  },
+  {
+   "country": "SN",
+   "list": "PEP_WD",
+   "thisWeek": 0,
+   "previousWeek": 2,
+   "change": -2
+  },
+  {
+   "country": "YE",
+   "list": "OFAC_SDN",
+   "thisWeek": 0,
+   "previousWeek": 2,
+   "change": -2
+  },
+  {
+   "country": "BA",
+   "list": "PEP_WD",
+   "thisWeek": 1,
+   "previousWeek": 0,
+   "change": 1
+  },
+  {
+   "country": "BR",
+   "list": "US_CSL",
+   "thisWeek": 1,
+   "previousWeek": 0,
+   "change": 1
+  },
+  {
+   "country": "CA",
+   "list": "PEP_WD",
+   "thisWeek": 0,
+   "previousWeek": 1,
+   "change": -1
+  },
+  {
+   "country": "CM",
+   "list": "PEP_WD",
+   "thisWeek": 0,
+   "previousWeek": 1,
+   "change": -1
+  },
+  {
+   "country": "EG",
+   "list": "OFAC_SDN",
+   "thisWeek": 0,
+   "previousWeek": 1,
+   "change": -1
+  },
+  {
+   "country": "FR",
+   "list": "US_CSL",
+   "thisWeek": 1,
+   "previousWeek": 0,
+   "change": 1
+  },
+  {
+   "country": "IQ",
+   "list": "PEP_WD",
+   "thisWeek": 0,
+   "previousWeek": 1,
+   "change": -1
+  },
+  {
+   "country": "IQ",
+   "list": "UK",
+   "thisWeek": 0,
+   "previousWeek": 1,
+   "change": -1
+  },
+  {
+   "country": "IQ",
+   "list": "UN",
+   "thisWeek": 0,
+   "previousWeek": 1,
+   "change": -1
+  },
+  {
+   "country": "IR",
+   "list": "OFAC_SDN",
+   "thisWeek": 2,
+   "previousWeek": 1,
+   "change": 1
+  },
+  {
+   "country": "JM",
+   "list": "OFAC_SDN",
+   "thisWeek": 1,
+   "previousWeek": 0,
+   "change": 1
+  },
+  {
+   "country": "KG",
+   "list": "PEP_WD",
+   "thisWeek": 1,
+   "previousWeek": 0,
+   "change": 1
+  },
+  {
+   "country": "KR",
+   "list": "US_CSL",
+   "thisWeek": 1,
+   "previousWeek": 0,
+   "change": 1
+  },
+  {
+   "country": "KZ",
+   "list": "PEP_WD",
+   "thisWeek": 0,
+   "previousWeek": 1,
+   "change": -1
+  },
+  {
+   "country": "LA",
+   "list": "OFAC_SDN",
+   "thisWeek": 1,
+   "previousWeek": 0,
+   "change": 1
+  },
+  {
+   "country": "MM",
+   "list": "PEP_WD",
+   "thisWeek": 0,
+   "previousWeek": 1,
+   "change": -1
+  },
+  {
+   "country": "NG",
+   "list": "PEP_WD",
+   "thisWeek": 0,
+   "previousWeek": 1,
+   "change": -1
+  },
+  {
+   "country": "OM",
+   "list": "OFAC_SDN",
+   "thisWeek": 1,
+   "previousWeek": 0,
+   "change": 1
+  },
+  {
+   "country": "PA",
+   "list": "OFAC_SDN",
+   "thisWeek": 1,
+   "previousWeek": 0,
+   "change": 1
+  },
+  {
+   "country": "PK",
+   "list": "OFAC_SDN",
+   "thisWeek": 1,
+   "previousWeek": 0,
+   "change": 1
+  },
+  {
+   "country": "PK",
+   "list": "US_CSL",
+   "thisWeek": 1,
+   "previousWeek": 0,
+   "change": 1
+  },
+  {
+   "country": "RO",
+   "list": "OFAC_SDN",
+   "thisWeek": 0,
+   "previousWeek": 1,
+   "change": -1
+  },
+  {
+   "country": "RU",
+   "list": "PEP_WD",
+   "thisWeek": 2,
+   "previousWeek": 1,
+   "change": 1
+  },
+  {
+   "country": "RW",
+   "list": "PEP_WD",
+   "thisWeek": 0,
+   "previousWeek": 1,
+   "change": -1
+  },
+  {
+   "country": "SC",
+   "list": "OFAC_SDN",
+   "thisWeek": 0,
+   "previousWeek": 1,
+   "change": -1
+  },
+  {
+   "country": "SD",
+   "list": "OFAC_SDN",
+   "thisWeek": 0,
+   "previousWeek": 1,
+   "change": -1
+  },
+  {
+   "country": "SG",
+   "list": "OFAC_SDN",
+   "thisWeek": 0,
+   "previousWeek": 1,
+   "change": -1
+  },
+  {
+   "country": "SZ",
+   "list": "PEP_WD",
+   "thisWeek": 0,
+   "previousWeek": 1,
+   "change": -1
+  },
+  {
+   "country": "TH",
+   "list": "PEP_WD",
+   "thisWeek": 0,
+   "previousWeek": 1,
+   "change": -1
+  },
+  {
+   "country": "TH",
+   "list": "US_CSL",
+   "thisWeek": 1,
+   "previousWeek": 0,
+   "change": 1
+  },
+  {
+   "country": "UG",
+   "list": "PEP_WD",
+   "thisWeek": 1,
+   "previousWeek": 0,
+   "change": 1
+  },
+  {
+   "country": "VG",
+   "list": "OFAC_SDN",
+   "thisWeek": 0,
+   "previousWeek": 1,
+   "change": -1
+  },
+  {
+   "country": "CN",
+   "list": "OFAC_SDN",
+   "thisWeek": 1,
+   "previousWeek": 1,
+   "change": 0
+  },
+  {
+   "country": "IR",
+   "list": "PEP_WD",
+   "thisWeek": 1,
+   "previousWeek": 1,
+   "change": 0
+  },
+  {
+   "country": "RU",
+   "list": "UK",
+   "thisWeek": 1,
+   "previousWeek": 1,
+   "change": 0
+  }
+ ],
+ "license": "CC BY 4.0, attribution: Unicorn Intelligence (https://intel.unicornprivate.com)"
+}

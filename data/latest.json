@@ -1,167 +1,148 @@
 {
  "period": {
-  "from": "2026-12-09",
-  "to": "2026-12-15"
+  "from": "2026-12-15",
+  "to": "2026-12-21"
  },
- "generatedAt": "2026-12-15T03:14:52.701Z",
- "totalNewEntries": 349,
+ "generatedAt": "2026-12-21T16:39:55.471Z",
+ "totalNewEntries": 1689,
  "days": [
-  {
-   "date": "2026-12-09",
-   "newEntries": 43
-  },
-  {
-   "date": "2026-12-10",
-   "newEntries": 36
-  },
-  {
-   "date": "2026-12-11",
-   "newEntries": 246
-  },
-  {
-   "date": "2026-12-12",
-   "newEntries": 10
-  },
-  {
-   "date": "2026-12-13",
-   "newEntries": 6
-  },
-  {
-   "date": "2026-12-14",
-   "newEntries": 5
-  },
   {
    "date": "2026-12-15",
    "newEntries": 3
+  },
+  {
+   "date": "2026-12-16",
+   "newEntries": 16
+  },
+  {
+   "date": "2026-12-17",
+   "newEntries": 1580
+  },
+  {
+   "date": "2026-12-18",
+   "newEntries": 0
+  },
+  {
+   "date": "2026-12-19",
+   "newEntries": 2
+  },
+  {
+   "date": "2026-12-20",
+   "newEntries": 87
+  },
+  {
+   "date": "2026-12-21",
+   "newEntries": 1
   }
  ],
  "byCountry": {
-  "TD": {
-   "PEP_WD": 156
-  },
-  "TG": {
-   "PEP_WD": 81
-  },
-  "MX": {
-   "OFAC_SDN": 33
-  },
-  "GB": {
-   "OFAC_SDN": 8
-  },
-  "MD": {
-   "OFAC_SDN": 6
-  },
-  "AE": {
-   "OFAC_SDN": 5
-  },
   "RU": {
-   "OFAC_SDN": 3,
-   "PEP_WD": 1,
-   "UK": 1
-  },
-  "GR": {
-   "OFAC_SDN": 5
-  },
-  "SE": {
-   "PEP_WD": 5
-  },
-  "NL": {
-   "PEP_WD": 5
-  },
-  "UA": {
-   "OFAC_SDN": 3
-  },
-  "RO": {
-   "OFAC_SDN": 1,
-   "PEP_WD": 2
-  },
-  "IQ": {
    "UK": 1,
-   "UN": 1,
-   "PEP_WD": 1
-  },
-  "IR": {
-   "OFAC_SDN": 1,
-   "PEP_WD": 1
-  },
-  "MH": {
-   "OFAC_SDN": 2
-  },
-  "RS": {
+   "EU": 1555,
    "PEP_WD": 2
   },
-  "MN": {
-   "PEP_WD": 2
-  },
-  "LU": {
-   "PEP_WD": 2
-  },
-  "SN": {
-   "PEP_WD": 2
-  },
-  "YE": {
-   "OFAC_SDN": 2
-  },
-  "IN": {
-   "PEP_WD": 2
-  },
-  "CN": {
-   "OFAC_SDN": 1
-  },
-  "EG": {
-   "OFAC_SDN": 1
+  "BS": {
+   "OFAC_SDN": 22
   },
   "SG": {
+   "US_CSL": 13
+  },
+  "CU": {
+   "OFAC_SDN": 13
+  },
+  "TW": {
+   "US_CSL": 12
+  },
+  "MY": {
+   "US_CSL": 9
+  },
+  "KH": {
+   "OFAC_SDN": 7
+  },
+  "CN": {
+   "US_CSL": 4,
    "OFAC_SDN": 1
+  },
+  "IN": {
+   "OFAC_SDN": 5
   },
   "TR": {
+   "OFAC_SDN": 5
+  },
+  "SS": {
+   "UK": 4
+  },
+  "AE": {
+   "US_CSL": 4
+  },
+  "IR": {
+   "PEP_WD": 1,
+   "OFAC_SDN": 2
+  },
+  "IL": {
+   "PEP_WD": 3
+  },
+  "GB": {
+   "OFAC_SDN": 3
+  },
+  "JP": {
+   "US_CSL": 3
+  },
+  "HK": {
+   "US_CSL": 3
+  },
+  "SE": {
+   "PEP_WD": 2
+  },
+  "ID": {
+   "US_CSL": 2
+  },
+  "PK": {
+   "OFAC_SDN": 1,
+   "US_CSL": 1
+  },
+  "UG": {
+   "PEP_WD": 1
+  },
+  "LA": {
    "OFAC_SDN": 1
   },
-  "SC": {
+  "KG": {
+   "PEP_WD": 1
+  },
+  "JM": {
    "OFAC_SDN": 1
   },
-  "VG": {
+  "BA": {
+   "PEP_WD": 1
+  },
+  "FR": {
+   "US_CSL": 1
+  },
+  "KR": {
+   "US_CSL": 1
+  },
+  "OM": {
    "OFAC_SDN": 1
+  },
+  "PA": {
+   "OFAC_SDN": 1
+  },
+  "BR": {
+   "US_CSL": 1
   },
   "TH": {
-   "PEP_WD": 1
-  },
-  "MM": {
-   "PEP_WD": 1
-  },
-  "SD": {
-   "OFAC_SDN": 1
-  },
-  "CM": {
-   "PEP_WD": 1
-  },
-  "SZ": {
-   "PEP_WD": 1
-  },
-  "KZ": {
-   "PEP_WD": 1
-  },
-  "NG": {
-   "PEP_WD": 1
-  },
-  "RW": {
-   "PEP_WD": 1
-  },
-  "CA": {
-   "PEP_WD": 1
+   "US_CSL": 1
   }
  },
  "byList": {
-  "OFAC_SDN": 76,
-  "PEP_WD": 270,
-  "UK": 2,
-  "UN": 1
+  "PEP_WD": 11,
+  "UK": 5,
+  "US_CSL": 55,
+  "OFAC_SDN": 63,
+  "EU": 1555
  },
  "lists": {
-  "OFAC_SDN": {
-   "name": "OFAC Specially Designated Nationals (SDN) List",
-   "url": "https://ofac.treasury.gov/specially-designated-nationals-and-blocked-persons-list-sdn-human-readable-lists"
-  },
   "PEP_WD": {
    "name": "Possible politically exposed persons (Wikidata)",
    "url": "https://www.wikidata.org/"
@@ -170,9 +151,17 @@
    "name": "UK Sanctions List",
    "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list"
   },
-  "UN": {
-   "name": "United Nations Security Council Consolidated List",
-   "url": "https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list"
+  "US_CSL": {
+   "name": "U.S. Consolidated Screening List (BIS Entity List, Denied Persons, Unverified, Military End User; State ITAR Debarred, Nonproliferation)",
+   "url": "https://www.trade.gov/consolidated-screening-list"
+  },
+  "OFAC_SDN": {
+   "name": "OFAC Specially Designated Nationals (SDN) List",
+   "url": "https://ofac.treasury.gov/specially-designated-nationals-and-blocked-persons-list-sdn-human-readable-lists"
+  },
+  "EU": {
+   "name": "EU Consolidated Financial Sanctions List",
+   "url": "https://data.europa.eu/data/datasets/consolidated-list-of-persons-groups-and-entities-subject-to-eu-financial-sanctions"
   }
  },
  "source": "Daily comparison of the official sanctions lists monitored by Unicorn Intelligence. Aggregated counts only, no names.",
